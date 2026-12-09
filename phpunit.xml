@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit bootstrap="vendor/autoload.php" cacheDirectory=".phpunit.cache"
+         failOnWarning="true" failOnRisky="true" failOnDeprecation="true">
+    <php>
+        <ini name="error_reporting" value="-1"/>
+    </php>
+    <testsuites>
+        <testsuite name="alfabank-payment">
+            <directory>tests</directory>
+        </testsuite>
+    </testsuites>
+</phpunit>
