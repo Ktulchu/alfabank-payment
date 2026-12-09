@@ -2,18 +2,22 @@
 
 [![CI](https://github.com/Ktulchu/alfabank-payment/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Ktulchu/alfabank-payment/actions/workflows/ci.yml)
 
+[![Packagist Version](https://img.shields.io/packagist/v/ktulchu/alfabank-payment)](https://packagist.org/packages/ktulchu/alfabank-payment)
+[![Total Downloads](https://img.shields.io/packagist/dt/ktulchu/alfabank-payment)](https://packagist.org/packages/ktulchu/alfabank-payment)
+[![PHP](https://img.shields.io/badge/PHP-8.2%2B-777BB4)](https://www.php.net/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
+
 Независимый REST-клиент для одностадийного интернет-эквайринга Альфа-Банка. PHP 8.2+, PSR-18 для HTTP-клиента, PSR-17 для фабрик сообщений. Сторонняя библиотека под лицензией MIT.
 
 ## Установка
 
-До публикации на Packagist установите доступную ветку из GitHub. Для приватного репозитория Composer потребуется авторизация GitHub с правом чтения. Пример использует Guzzle и расширение PHP OpenSSL.
+Пакет доступен на [Packagist](https://packagist.org/packages/ktulchu/alfabank-payment). Для установки стабильной версии:
 
 ~~~sh
-composer config repositories.alfabank-payment vcs https://github.com/Ktulchu/alfabank-payment.git
-composer require "ktulchu/alfabank-payment:dev-main" "guzzlehttp/guzzle:^7.10"
+composer require ktulchu/alfabank-payment:^0.1
 ~~~
 
-После выхода версии на Packagist используйте версионное ограничение в приложении:
+Библиотека принимает PSR-18 HTTP-клиент и фабрики PSR-17. Для приведённого ниже примера с Guzzle (требуется PHP OpenSSL):
 
 ~~~sh
 composer require "ktulchu/alfabank-payment:^0.1" "guzzlehttp/guzzle:^7.10"
